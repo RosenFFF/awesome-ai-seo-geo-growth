@@ -1,0 +1,21 @@
+{
+  "repo_key": "seo",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-seo-geo-growth",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-seo-geo-growth",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-seo-geo-growth/",
+  "title": "Awesome AI SEO, GEO (Generative Engine Optimization) & Growth Hacking",
+  "subtitle": "AI SEO、GEO（大模型搜索优化）与全渠道增长黑客全景库：技术 SEO、ChatGPT/Perplexity 引用优化、程序化 SEO、关键词审计、外链矩阵、CRO 转化与联盟营销变现",
+  "github_description": "AI SEO、GEO (生成式引擎优化) 与全渠道增长黑客全景库：技术 SEO 工具、llms.txt 与 AI 搜索可见性优化、程序化 SEO、关键词调研、外链增长、CRO A/B 测试与 Affiliate 变现（含可视化门户与定时更新）",
+  "topics": [
+    "seo",
+    "geo",
+    "generative-engine-optimization",
+    "llms-txt",
+    "programmatic-seo",
+    "growth-hacking",
+    "affiliate-marketing",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    K[\"01 关键词与意图洞察<br>需求挖掘 / 竞品词库\"] --> C[\"02 内容与程序化生产<br>pSEO / AI 内容流水线\"] --> G[\"03 技术 SEO 与 GEO 优化<br>Schema / llms.txt / AI 引用监控\"] --> M[\"04 外链、转化与联盟变现<br>外链矩阵 / CRO / Affiliate\"]"
+}

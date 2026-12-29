@@ -1,0 +1,27 @@
+{
+  "last_scan_at": "2026-12-29T04:08:51Z",
+  "reserved_slots": [
+    {
+      "slot_id": "GEO-01",
+      "category": "geo-tracking-tools",
+      "topic": "中文大模型（DeepSeek / 豆包 / Kimi / 元宝）GEO 引用率监测工具",
+      "status": "待补充",
+      "notes": "预留国内 AI 搜索引用排名追踪方案"
+    },
+    {
+      "slot_id": "GEO-02",
+      "category": "programmatic-seo-playbooks",
+      "topic": "Google 核心算法更新后零降权高质量 pSEO 实测模板",
+      "status": "待补充",
+      "notes": "持续追踪带真实交互小工具的高权重页面范式"
+    },
+    {
+      "slot_id": "GEO-03",
+      "category": "affiliate-seo-monetization",
+      "topic": "高佣金循环分成 AI SaaS 联盟项目精选目录",
+      "status": "待补充",
+      "notes": "整理 30%+ 持续分成的优质海外与国内 SaaS 联盟"
+    }
+  ],
+  "auto_discovered": []
+}

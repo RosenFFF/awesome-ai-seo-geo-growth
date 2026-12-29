@@ -1,0 +1,22 @@
+[
+  {
+    "label": "GEO & llms.txt Tools",
+    "query": "llms.txt OR generative engine optimization OR ai search visibility stars:>50 pushed:>2025-06-01",
+    "target_category": "llms-txt-ai-crawlers"
+  },
+  {
+    "label": "Open Source SEO Audit & MCP",
+    "query": "seo audit open source OR google search console mcp stars:>80 pushed:>2025-06-01",
+    "target_category": "seo-mcp-analytics"
+  },
+  {
+    "label": "Programmatic SEO & Growth",
+    "query": "programmatic seo OR seo analyzer python typescript stars:>100 pushed:>2025-06-01",
+    "target_category": "technical-seo-audit"
+  },
+  {
+    "label": "A/B Testing & Open Analytics",
+    "query": "ab testing open source OR feature flags growthbook posthog stars:>300 pushed:>2025-06-01",
+    "target_category": "cro-ab-testing"
+  }
+]
